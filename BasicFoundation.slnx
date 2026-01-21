@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="BoxingUnboxing/BoxingUnboxing.csproj" Id="2bd35bb6-16ac-4516-8d83-5eb8bbe28f7c" />
+  <Project Path="ClassObjectsandNamespace/ClassObjectsandNamespace.csproj" Id="01df3bf8-1e52-49db-837a-36c3f2856985" />
+  <Project Path="DataTypeCastingandConversion/DataTypeCastingandConversion.csproj" Id="89e1b556-9cfd-4204-9051-5ce9da1b8636" />
+  <Project Path="DLLConcept/DLLConcept.csproj" Id="1a8b4ee5-0952-4503-b958-36304c22b358" />
+  <Project Path="FirstProgramHelloWord/FirstProgramHelloWord.csproj" Id="e7904262-f8c5-417b-9094-688e31de49f5" />
+  <Project Path="ValueTypeAndRefernceType/ValueTypeAndRefernceType.csproj" Id="4400a0a1-dcbe-4068-96ee-883e5eb78c62" />
+  <Project Path="VBCTSCLS/VBCTSCLS.vbproj" />
+</Solution>
