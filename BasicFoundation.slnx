@@ -3,10 +3,14 @@
   <Project Path="BoxingUnboxing/BoxingUnboxing.csproj" Id="2bd35bb6-16ac-4516-8d83-5eb8bbe28f7c" />
   <Project Path="ClassObjectsandNamespace/ClassObjectsandNamespace.csproj" Id="01df3bf8-1e52-49db-837a-36c3f2856985" />
   <Project Path="DataTypeCastingandConversion/DataTypeCastingandConversion.csproj" Id="89e1b556-9cfd-4204-9051-5ce9da1b8636" />
+  <Project Path="Delegates/Delegates.csproj" Id="b12e933a-54b4-452a-b5c7-1a265a3b76e9" />
   <Project Path="DLLConcept/DLLConcept.csproj" Id="1a8b4ee5-0952-4503-b958-36304c22b358" />
   <Project Path="ExceptionHandling/ExceptionHandling.csproj" Id="30d8ea1e-3755-4ce4-ab7e-0d3ad85b72ce" />
   <Project Path="FirstProgramHelloWord/FirstProgramHelloWord.csproj" Id="e7904262-f8c5-417b-9094-688e31de49f5" />
-  <Project Path="ThreadingandParallelExecution/ThreadingandParallelExecution.csproj" Id="c4bb3e5a-20d3-4342-8e8b-efbf0a201f6d" />
+  <Project Path="GarbageCollector/GarbageCollector.csproj" Id="cb8feb63-aef8-47fb-aadd-8082189fac7a" />
+  <Project Path="LINQLanguageIntegratedQuery/LINQLanguageIntegratedQuery.csproj" Id="6eaa1a39-67a9-4f62-aa4a-64441771edd8" />
+  <Project Path="ReadingAndWritingFiles/ReadingAndWritingFiles.csproj" Id="fa3eeba3-af7d-48b6-a460-edc6a17b3cae" />
+  <Project Path="ThreadAndMultiThreadSafetyPooling/ThreadAndMultiThreadSafetyPooling.csproj" Id="beaee6a5-61c5-4edb-a519-3b9564a1a528" />
   <Project Path="ValueTypeAndRefernceType/ValueTypeAndRefernceType.csproj" Id="4400a0a1-dcbe-4068-96ee-883e5eb78c62" />
   <Project Path="VBCTSCLS/VBCTSCLS.vbproj" />
 </Solution>
